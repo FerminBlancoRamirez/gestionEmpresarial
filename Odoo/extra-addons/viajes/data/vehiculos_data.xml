@@ -1,0 +1,10 @@
+<odoo>
+    <record id="vehiculo_1" model="viajes.vehiculo">
+        <field name="modelo">Corolla</field>
+        <field name="marca">Toyota</field>
+    </record>
+    <record id="vehiculo_2" model="viajes.vehiculo">
+        <field name="modelo">Golf</field>
+        <field name="marca">Volkswagen</field>
+    </record>
+</odoo>
